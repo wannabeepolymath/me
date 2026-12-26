@@ -55,6 +55,7 @@ h2 { font: 400 clamp(32px, 3vw, 40px)/1.1 var(--serif); letter-spacing: -.02em; 
 
 .ledger a { display: grid; grid-template-columns: 50px var(--name) minmax(0, 1fr) 20px; align-items: center; gap: 4px 28px; min-height: 84px; padding: 8px 0; }
 .ledger img { width: 50px; height: 50px; object-fit: contain; mix-blend-mode: multiply; }
+.ledger .logo { padding: 5px; mix-blend-mode: normal; }
 .ledger strong { font: 500 clamp(23px, 2vw, 26px)/1.15 var(--serif); letter-spacing: -.01em; }
 .ledger span { font-size: 16px; line-height: 1.45; color: var(--muted); transition: color .2s; }
 .ledger .i { width: 20px; height: 20px; color: var(--muted); justify-self: end; transition: color .2s; }
